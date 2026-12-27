@@ -34,6 +34,6 @@ Estudiante de **Desarrollo de Software** en Mendoza, Argentina. Me enfoco en cre
 
 ### 📫 Contacto
 
-* **LinkedIn:** [Tomás Juri] (https://linkedin.com/in/tomás-jurii)
+* **LinkedIn:** [Tomás Juri] (https://linkedin.com/in/tomas-jurii)
 * **Portfolio:** [Ver portfolio web](https://TU-PORTFOLIO-AQUI.vercel.app) *(en desarrollo)*
 * **Email:** tomasjuri2020@gmail.com
